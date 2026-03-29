@@ -16,3 +16,7 @@ El proyecto consiste en desarrollar la versión móvil de la aplicación Vinilos
 El principal desafío del proyecto radica en adaptar dichas funcionalidades al entorno móvil, teniendo en cuenta las restricciones propias de los dispositivos Android, como las limitaciones de hardware, las políticas del sistema operativo y el modelo de programación específico de esta plataforma. En este contexto, se espera construir una aplicación que ofrezca una experiencia de usuario adecuada, consistente y funcional dentro del ecosistema móvil.
 
 Para el desarrollo de la solución se utilizará el lenguaje Kotlin, aprovechando buenas prácticas de ingeniería de software y desarrollo móvil. El propósito final es entregar una aplicación robusta, alineada con los requerimientos del negocio y capaz de trasladar al entorno móvil las capacidades principales de Vinilos.
+
+### **Franjas de Reuniones**
+- Martes (7:00 PM)
+- Domingo (10:00 AM)
