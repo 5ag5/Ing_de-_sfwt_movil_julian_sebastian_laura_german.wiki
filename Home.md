@@ -10,7 +10,6 @@ Welcome to the Ing_de-_sfwt_movil_julian_sebastian_laura_german wiki!
 | Daza      | Julian    | jf.dazar1@uniandes.edu.co      | ??????         |
 
 ### **Descripcion del Proyecto**
-Descripción del proyecto
 
 El proyecto consiste en desarrollar la versión móvil de la aplicación Vinilos para dispositivos Android, por encargo de la empresa The Software Design Company (TSDC). Esta nueva versión busca replicar la funcionalidad ya existente en la versión web, reutilizando una API REST previamente desarrollada, la cual presenta una estructura y comportamiento muy similares a los ya conocidos en la plataforma web.
 
