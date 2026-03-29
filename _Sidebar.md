@@ -1,6 +1,6 @@
 ##Secciones
 
-- [Incepcion](Arquitectura-Inicial)
-- [Iteracion 1](Arquitectura-Inicial)
-- [Iteracion 2](Arquitectura-Inicial)
-- [Iteracion 3](Arquitectura-Inicial)
+- [Inception](Inception)
+- [Iteracion 1]([Iteracion 1)
+- [Iteracion 2](Iteracion 2)
+- [Iteracion 3](Iteracion 3)
