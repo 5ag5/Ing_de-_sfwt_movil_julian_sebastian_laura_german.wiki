@@ -20,6 +20,3 @@ Para el desarrollo de la solución se utilizará el lenguaje Kotlin, aprovechand
 ### **Franjas de Reuniones**
 - Martes (7:00 PM)
 - Domingo (10:00 AM)
-
-### **Tablero Kanban**
-[Tablero-Kanban](https://github.com/users/5ag5/projects/2)
