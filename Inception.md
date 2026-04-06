@@ -9,4 +9,5 @@ Inception page.
 ### **Diseño de UX/UI**
 [Diseño-UX/UI](https://www.figma.com/design/TCSIMi2PnVs2DNHN4iYrcA/Desarrollo-de-apps-moviles?node-id=0-1&p=f)
 
-
+### **Reunión de equipo W2**
+[Link-reunion-equipo](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQBCvbYy3cXbQLttntGQsOzPARMMWNRER621IkJgZYN3jFg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kE2qJP)
