@@ -10,7 +10,7 @@
 
 ---
 
-# **Descripcion del Proyecto**
+# 📌 **Descripcion del Proyecto**
 
 El proyecto consiste en desarrollar la versión móvil de la aplicación Vinilos para dispositivos Android, por encargo de la empresa The Software Design Company (TSDC). Esta nueva versión busca replicar la funcionalidad ya existente en la versión web, reutilizando una API REST previamente desarrollada, la cual presenta una estructura y comportamiento muy similares a los ya conocidos en la plataforma web.
 
@@ -20,7 +20,7 @@ Para el desarrollo de la solución se utilizará el lenguaje Kotlin, aprovechand
 
 ---
 
-# Backlog de Producto
+# 📌 Backlog de Producto
 
 ##  Descripción
 
@@ -48,7 +48,7 @@ Este backlog sirve como base para la planificación de los sprints y la asignaci
 
 ---
 
-## Estimación de Puntos de Historia
+## 📌 Estimación de Puntos de Historia
 
 Para estimar el esfuerzo de cada historia de usuario, el equipo utilizó la técnica de **Story Points** basada en la **serie de Fibonacci**:
 
