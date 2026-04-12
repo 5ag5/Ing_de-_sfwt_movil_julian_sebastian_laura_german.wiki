@@ -105,3 +105,21 @@ El equipo tuvo en cuenta los siguientes factores:
 ### **Franjas de Reuniones**
 - Martes (7:00 PM)
 - Domingo (10:00 AM)
+
+# 📌 **Reglas de Trabajo**
+
+## Compromisos Generales
+
+- Llegar puntuales a las reuniones. 
+- Hacer una reunión al principio de la semana: Martes de cada Semana. 
+- Revisar el material antes de cada reunión del equipo. Esto, para avanzar en las reuniones y entender que se debe hacer cada semana. 
+- Cumplir las fechas estipuladas del trabajo individual del equipo, para no generar retrasos, para entregar el trabajo semanal. 
+- Revisar los entregables antes de subirlos: Reunirnos por la mañana el Domingo.
+
+## Forma de Gestionar y Asegurar la realización de las tareas: 
+- Comunicación continua por whatsApp. 
+- Si alguien presenta un problema, avisar por whatsApp. 
+- Reunión del Domingo, para revisar cumplimiento del trabajo.
+- Cumplir la asistencia en las reuniones. 
+- El tablero de GitHub para realizar seguimiento de las actividades/requerimientos etc y mantenerlo al día. 
+
