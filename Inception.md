@@ -1,5 +1,8 @@
 Inception page. 
 
+### **Reglas de trabajo**
+[Link-reglas-trabajo](https://uniandes-my.sharepoint.com/:w:/g/personal/l_pinzonm2_uniandes_edu_co/IQBvShyZ7_nKTLq6aagtmDY0AZ1wwsbKT-gvbEbOZyAc-3o?e=tpCCQF)
+
 ### **Tablero Kanban**
 [Tablero-Kanban](https://github.com/users/5ag5/projects/2)
 
