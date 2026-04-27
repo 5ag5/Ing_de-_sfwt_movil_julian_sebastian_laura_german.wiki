@@ -3,6 +3,10 @@
 
 [Link-reunion-equipo-semana-4](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQANuxWrW48bSaQ9HHrthWFSAffVgDyFYd7Myz4UlosTHxA?email=jf.dazar1%40uniandes.edu.co&e=oShU9X)
 
+
+## Estrategia de pruebas
+[ESTRATEGIA DE PRUEBAS V0.pdf](https://github.com/user-attachments/files/26882049/ESTRATEGIA.DE.PRUEBAS.V0.pdf)
+
 ## Diseño de Arquitectura
 
 ### Explicación del diagrama de paquetes
@@ -26,8 +30,6 @@ También se muestra cómo VinilosApiService, ServiceAdapter, AlbumRepositoryImpl
 <img width="443" height="1112" alt="image" src="https://github.com/user-attachments/assets/f93da6cf-8494-47ef-8031-b1c2b13fdd9b" />
 
 
-## Estrategia de pruebas
-[ESTRATEGIA DE PRUEBAS V0.pdf](https://github.com/user-attachments/files/26882049/ESTRATEGIA.DE.PRUEBAS.V0.pdf)
 
 
 ### **Resultados pruebas E2E**
