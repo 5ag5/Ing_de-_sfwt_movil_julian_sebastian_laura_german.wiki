@@ -45,7 +45,7 @@ También se muestra cómo VinilosApiService, ServiceAdapter, AlbumRepositoryImpl
 La imagen muestra el reporte generado por Gradle 8.7 tras ejecutar las pruebas de interfaz (E2E) con Espresso para la HU01. Se ejecutaron 4 tests dentro del paquete com.tsdc.vinilos, obteniendo 0 failures, 0 skipped y una duración total de 14.186s, alcanzando un 100% de éxito. Estas pruebas validan que la actividad principal se inicia correctamente, que se muestra el encabezado de la librería al navegar a la sección de álbumes, que el catálogo despliega los títulos esperados y que el filtro de búsqueda funciona adecuadamente. El resultado confirma que el flujo completo de consulta del catálogo de álbumes opera según lo esperado.
 
 
-* **HU02 - Consultar información detallada de un album**
+* **HU02 - Consultar información detallada de un álbum**
 
 <img width="900" src="https://github.com/user-attachments/assets/ad024b86-af40-4212-9342-8e31e2613187" />
 
