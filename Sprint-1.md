@@ -4,3 +4,6 @@
 ### **Reunión de equipo W4**
 [Link-reunion-equipo](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQANuxWrW48bSaQ9HHrthWFSAffVgDyFYd7Myz4UlosTHxA?email=jf.dazar1%40uniandes.edu.co&e=oShU9X)
 
+### **Estrategia de pruebas**
+[Estrategia de pruebas 1](Estrategia-de-pruebas-1)
+
