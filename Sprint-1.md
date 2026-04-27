@@ -32,11 +32,13 @@ También se muestra cómo VinilosApiService, ServiceAdapter, AlbumRepositoryImpl
 
 
 
-### **Resultados pruebas E2E**
+## **Resultados pruebas E2E**
 * **HU01 - Consultar catálogo de álbumes**
 
 
 <img width="900"  src="https://github.com/user-attachments/assets/0dbb656a-3493-4422-9264-d65ae6562954" />
+
+[Ver video](https://drive.google.com/file/d/1kMerzaBtNNMsEyj7QoedlLoLAEtFnRvN/view?usp=sharing)
 
 **Análisis:**
 
@@ -47,6 +49,8 @@ La imagen muestra el reporte generado por Gradle 8.7 tras ejecutar las pruebas d
 
 <img width="900" src="https://github.com/user-attachments/assets/ad024b86-af40-4212-9342-8e31e2613187" />
 
+[Ver video](https://drive.google.com/file/d/1Tg8yDr4RhaDXQuXFt-77c2xI-4ihP9VQ/view?usp=sharing)
+
 **Análisis:**
 
 La imagen presenta el reporte de ejecución de la clase `AlbumDetailE2ETest`, perteneciente al paquete `com.tsdc.vinilos`, realizado sobre un emulador Medium Phone (AVD) con Android 14. En total se ejecutaron 4 pruebas, sin fallos ni omisiones (0 failures, 0 skipped), con una duración de 44.274 segundos, alcanzando una tasa de éxito del 100%.
@@ -54,3 +58,5 @@ La imagen presenta el reporte de ejecución de la clase `AlbumDetailE2ETest`, pe
 Las pruebas verifican el correcto funcionamiento del flujo de consulta del detalle de un álbum: primero, que al seleccionar el primer elemento del listado se navega adecuadamente a la vista de detalle (`fromAlbumsTab_tapFirstItem_showsAlbumDetail`); segundo, que se despliegan correctamente los metadatos del álbum (`showsAlbumMetadata`); tercero, que se visualizan tanto la descripción como el botón de regreso (`showsDescriptionAndBackButton`); y finalmente, que al utilizar dicho botón se retorna al listado de álbumes (`fromAlbumDetail_tapBack_returnsToAlbumsTab`).
 
 En conjunto, los resultados evidencian que el flujo completo de visualización del detalle de un álbum se ejecuta de manera correcta y consistente, cumpliendo con los criterios funcionales esperados.
+
+
