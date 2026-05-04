@@ -14,9 +14,9 @@ Link-reunion-equipo-semana-6
 
 ### Explicación del diagrama de paquetes
 El diagrama de paquetes muestra cómo se organiza internamente la aplicación Android Vinilos. La estructura separa la interfaz de usuario en ui, la lógica de negocio en domain, el acceso a datos en data y la configuración de dependencias en di. Esta división permite mantener una arquitectura MVVM más ordenada, donde cada paquete tiene una responsabilidad clara.
-Además, se evidencia que la aplicación puede consumir información desde la API REST mediante remote, almacenar datos localmente mediante local y transformar objetos entre capas usando mappers. Esta organización facilita el mantenimiento, las pruebas y la evolución de las historias HU01 y HU02.
+Además, se evidencia que la aplicación puede consumir información desde la API REST mediante remote, almacenar datos localmente mediante local y transformar objetos entre capas usando mappers. Esta organización facilita el mantenimiento, las pruebas y la evolución de las historias HU01 a la HU05.
 
-<img width="1843" height="984" alt="image" src="https://github.com/user-attachments/assets/34671177-4e41-4c1e-be22-342859134d3e" />
+<img width="1035" height="709" alt="image" src="https://github.com/user-attachments/assets/528682c6-7e3c-48a9-a384-4222827a0c60" />
 
 
 ### Explicación del diagrama de componentes
