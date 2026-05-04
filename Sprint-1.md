@@ -59,4 +59,7 @@ Las pruebas verifican el correcto funcionamiento del flujo de consulta del detal
 
 En conjunto, los resultados evidencian que el flujo completo de visualización del detalle de un álbum se ejecuta de manera correcta y consistente, cumpliendo con los criterios funcionales esperados.
 
+## **Retrospectiva de la iteración 1**
+[Retrospectiva Sprint 1.pdf](https://github.com/user-attachments/files/27326877/Retrospectiva.Sprint.1.pdf)
+
 
