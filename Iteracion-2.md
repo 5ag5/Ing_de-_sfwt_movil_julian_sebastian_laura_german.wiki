@@ -23,11 +23,11 @@ Además, se evidencia que la aplicación puede consumir información desde la AP
 El diagrama de componentes representa el flujo general de comunicación entre las partes principales de la aplicación. El usuario interactúa con las pantallas Android, estas se apoyan en el ViewModel o casos de uso, y posteriormente se consulta el repositorio para obtener la información de álbumes.
 El repositorio actúa como intermediario entre el dominio y las fuentes de datos. Puede obtener información desde la API REST usando Retrofit o desde la base local Room. También se incluye Espresso como componente de pruebas, ya que permite validar el comportamiento de la interfaz y comprobar que las pantallas principales funcionen correctamente.
 
-<img width="443" height="1112" alt="image" src="https://github.com/user-attachments/assets/e69bc90a-a067-44ba-b4c6-9064e654916f" />
-
+<img width="1861" height="755" alt="diagram-8502060840490549692" src="https://github.com/user-attachments/assets/45eee847-53a9-4333-a043-5a533937e6e6" />
 
 ### Explicación del diagrama de clases
-El diagrama de clases detalla las clases e interfaces principales que participan en las historias de usuario relacionadas con álbumes. La clase Album representa el modelo de dominio usado por la aplicación, mientras que AlbumDto representa los datos recibidos desde la API y AlbumEntity representa los datos almacenados localmente.
-También se muestra cómo VinilosApiService, ServiceAdapter, AlbumRepositoryImpl, AlbumMapper y los casos de uso colaboran para obtener, transformar y entregar la información a las pantallas. Esta separación permite que la UI no dependa directamente de Retrofit ni de Room, sino de una capa de dominio más estable y fácil de probar.
+El diagrama de clases detalla el flujo iniciando en la capa de presentación (screens), que invoca casos de uso en el dominio.
+Los casos de uso dependen de interfaces de repositorio, las cuales son implementadas en la capa de datos.
+Estas implementaciones interactúan con fuentes remotas (API) y locales (DAO), usando mappers para transformar entre DTOs, entidades y modelos de dominio. Esta separación permite que la UI no dependa directamente de Retrofit, sino de una capa de dominio más estable y fácil de probar.
 
-<img width="443" height="1112" alt="image" src="https://github.com/user-attachments/assets/f93da6cf-8494-47ef-8031-b1c2b13fdd9b" />
+<img width="1902" height="423" alt="diagram-10919539456557189791" src="https://github.com/user-attachments/assets/21ceeb51-8f98-43d2-8534-1e43cf4edd64" />
