@@ -6,6 +6,10 @@
 
 Link-reunion-equipo-semana-6
 
+
+## Estrategia de pruebas
+[ESTRATEGIA.DE.PRUEBAS.V1 - IT2.pdf](https://github.com/user-attachments/files/27326917/ESTRATEGIA.DE.PRUEBAS.V1.-.IT2.pdf)
+
 ## Diseño de Arquitectura
 
 ### Explicación del diagrama de paquetes
