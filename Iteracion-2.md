@@ -1,3 +1,11 @@
+
+
+
+## Reuniones del equipo
+[Link-reunion-equipo-semana-5](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQCtuJSiWEkeTYOeZZkDiVA4AfMP9qH-IpGwEyt4MHYOgoc)
+
+Link-reunion-equipo-semana-6
+
 ## Diseño de Arquitectura
 
 ### Explicación del diagrama de paquetes
