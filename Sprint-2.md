@@ -31,3 +31,22 @@ Los casos de uso dependen de interfaces de repositorio, las cuales son implement
 Estas implementaciones interactúan con fuentes remotas (API) y locales (DAO), usando mappers para transformar entre DTOs, entidades y modelos de dominio. Esta separación permite que la UI no dependa directamente de Retrofit, sino de una capa de dominio más estable y fácil de probar.
 
 <img width="1902" height="423" alt="diagram-10919539456557189791" src="https://github.com/user-attachments/assets/21ceeb51-8f98-43d2-8534-1e43cf4edd64" />
+
+## Caché local con Room
+La app guarda en SQLite (Room) copias de los datos que vienen del API en Railway, para poder mostrarlos cuando no hay red o la petición falla.
+
+### Comportamiento
+Si la red responde bien: se obtienen datos del servidor, se muestran al usuario y se actualiza la caché (listas completas se reemplazan; el detalle de un álbum o artista se guarda por fila).
+Si la red falla: se intenta leer lo último guardado en Room. Si hay datos guardados, se muestran; si la caché está vacía, se propaga el error como antes.
+
+### Alcance
+Álbumes: lista y detalle por ID.
+
+Artistas: lista y detalle por ID (los favoritos siguen en su propia tabla; no se mezclan con la lista en caché).
+
+Coleccionistas: lista.
+
+### Notas
+No hay caducidad por tiempo (TTL) ni borrado automático: la caché se renueva cuando una petición exitosa vuelve a escribir en Room, o desaparece si el usuario borra datos de la app o desinstala.
+Con conectividad normal, siempre se prioriza el backend; la caché no oculta datos nuevos en el servidor.
+
