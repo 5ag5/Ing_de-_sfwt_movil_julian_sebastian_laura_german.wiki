@@ -52,7 +52,7 @@ Con conectividad normal, siempre se prioriza el backend; la caché no oculta dat
 
 ## Micro optimizaciones
 
-| Tipo | Cambio realizado | Optimización / Mejora | Beneficio |
+| Tipo | Cambio realizado | Optimización | Beneficio |
 |---|---|---|---|
 | feat | Configuración de Lint y SonarQube | Integración de análisis estático en `build.gradle.kts` | Detección automática de problemas de calidad, rendimiento y mantenibilidad |
 | refactor | Limpieza de `MainActivity` | Eliminación de logs y código de debugging innecesario | Reduce trabajo en startup y mejora limpieza del código |
