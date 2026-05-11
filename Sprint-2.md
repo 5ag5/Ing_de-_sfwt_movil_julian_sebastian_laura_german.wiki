@@ -64,3 +64,7 @@ Con conectividad normal, siempre se prioriza el backend; la caché no oculta dat
 Durante el proceso de micro-optimizaciones se implementaron mejoras enfocadas en calidad de código, mantenibilidad y buenas prácticas de desarrollo Android. Se integraron herramientas de análisis estático como Android Lint y SonarQube para identificar posibles problemas de rendimiento, duplicación y código innecesario.
 
 Adicionalmente, se realizó limpieza de código de debugging, eliminación de callbacks vacíos y centralización de recursos reutilizables como colores, textos y dimensiones. También se reorganizaron constantes de UI y etiquetas de prueba para mejorar la separación de responsabilidades y reducir deuda técnica dentro del proyecto.
+
+## Resultados del perfilamiento de la app
+
+
