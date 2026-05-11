@@ -4,7 +4,7 @@
 ## Reuniones del equipo
 [Link-reunion-equipo-semana-5](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQCtuJSiWEkeTYOeZZkDiVA4AfMP9qH-IpGwEyt4MHYOgoc)
 
-Link-reunion-equipo-semana-6
+[Link-reunion-equipo-semana-6](https://uniandes-my.sharepoint.com/:v:/g/personal/jf_dazar1_uniandes_edu_co/IQAhp5e0VbF3RbvQzhnwlCGRAUgHp9ryQ_qefw1UTUTSYHk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PMRnYg)
 
 
 ## Estrategia de pruebas
