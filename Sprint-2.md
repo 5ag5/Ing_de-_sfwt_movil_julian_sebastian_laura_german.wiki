@@ -67,4 +67,24 @@ Adicionalmente, se realizó limpieza de código de debugging, eliminación de ca
 
 ## Resultados del perfilamiento de la app
 
+## Resultados de las pruenas de la aplicacion hechas con Espresso
+
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/c6c09ae2-ed9a-4de1-a6d1-91e74f5d3a2f" />
+
+### Análisis de pruebas ejecutadas con Espresso, Compose UI Test y Gradle 8.7
+
+De acuerdo con el reporte generado por Gradle 8.7, se ejecutaron 17 pruebas instrumentadas sobre la aplicación Android Vinilos. El resultado general fue exitoso: 17 pruebas ejecutadas, 0 fallidas, 0 omitidas, duración total de 34.914 segundos y tasa de éxito del 100%. Esto indica que, para los escenarios automatizados definidos, la aplicación respondió correctamente en el emulador/dispositivo de prueba y no presentó fallos de ejecución durante la validación.
+
+Las pruebas cubren principalmente flujos de interfaz de usuario usando Espresso y Jetpack Compose UI Testing. En el repositorio se observa que las pruebas se encuentran bajo app/src/androidTest/java/com/tsdc/vinilos, lo cual confirma que son pruebas instrumentadas ejecutadas sobre un entorno Android real o emulado, no únicamente pruebas unitarias locales. Además, el proyecto tiene configuradas dependencias para espresso-core, androidx.test, ui-test-junit4 y AndroidJUnitRunner, lo que respalda la estrategia de pruebas de UI e integración en Androi
+
+El resultado obtenido permite concluir que los escenarios funcionales principales definidos para la interfaz de usuario se comportan correctamente en el entorno de prueba utilizado. Las pruebas validan tanto navegación como renderizado de información y acciones básicas del usuario.
+
+Clase de prueba | Cantidad | Resultado | Enfoque evaluado
+-- | -- | -- | --
+AlbumDetailE2ETest | 4 | 100% | Navegación desde álbumes hacia detalle, metadata, descripción y botón volver
+AlbumScreenEspressoTest | 3 | 100% | Pantalla de álbumes, visualización de catálogo y búsqueda
+ArtistDetailComposeTest | 5 | 100% | Detalle de artista, metadata, favoritos, botón seguir y navegación atrás
+ArtistListComposeTest | 2 | 100% | Listado de artistas y filtrado por búsqueda
+CollectorListComposeTest | 2 | 100% | Listado de coleccionistas y filtrado por correo
+MainActivityEspressoTest | 1 | 100% | Arranque básico de la actividad principal
 
