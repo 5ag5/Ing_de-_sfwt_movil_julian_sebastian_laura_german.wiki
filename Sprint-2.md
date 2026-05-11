@@ -67,7 +67,57 @@ Adicionalmente, se realizó limpieza de código de debugging, eliminación de ca
 
 ## Resultados del perfilamiento de la app
 
-## Resultados de las pruenas de la aplicacion hechas con Espresso
+### Perfilamiento de memoria — Heap Dump
+
+<img width="1232" height="1374" alt="image" src="https://github.com/user-attachments/assets/8afdc2fc-d05a-4a97-8ccd-149c86f3144e" />
+
+Se realizó un análisis de memoria utilizando Android Profiler mediante la funcionalidad *Heap Dump*, mientras la aplicación ejecutaba flujos funcionales relacionados con la visualización de detalles de álbumes y navegación entre pantallas.
+
+Durante la ejecución se observó:
+
+- Uso estable de memoria durante la interacción con la aplicación.
+- 0 leaks detectados, indicando ausencia de fugas de memoria evidentes.
+- 0 duplicates críticos en objetos analizados.
+- Correcto comportamiento de componentes Jetpack Compose y renderizado de imágenes.
+- Consumo controlado de memoria Java y memoria nativa durante las pruebas.
+
+El análisis permitió validar la estabilidad general del manejo de memoria y el comportamiento adecuado de la aplicación bajo escenarios normales de uso.
+
+### Monitoreo en tiempo real — CPU y memoria
+
+<img width="1600" height="578" alt="image" src="https://github.com/user-attachments/assets/52dd2b3f-9e69-4915-8622-ea4008cb77f4" />
+
+Se realizó monitoreo en tiempo real utilizando Android Profiler durante la navegación e interacción continua con la aplicación, incluyendo carga de pantallas, visualización de detalles y consumo de datos desde el backend.
+
+El análisis permitió observar:
+
+- Uso estable de memoria durante toda la ejecución.
+- Consumo de CPU controlado durante la navegación entre pantallas.
+- Actividad normal de hilos (threads) asociados a renderizado, Compose y procesamiento interno.
+- Ausencia de picos críticos o comportamiento anómalo en el consumo de recursos.
+- Correcto comportamiento de la aplicación bajo interacción continua del usuario.
+
+Los resultados evidencian un desempeño estable de la aplicación y un manejo adecuado de recursos durante escenarios normales de uso.
+
+### Seguimiento de asignaciones de memoria (Java/Kotlin Allocations)
+
+<img width="1600" height="137" alt="image" src="https://github.com/user-attachments/assets/5d90f681-178f-456f-b0b6-34d0667522a4" />
+
+Se realizó monitoreo de asignaciones de memoria utilizando Android Profiler durante la navegación e interacción continua con la aplicación, incluyendo carga de pantallas, apertura de detalles y consumo de datos desde el backend.
+
+Durante la ejecución se observaron múltiples eventos de asignación de memoria (allocations) asociados a renderizado de componentes Jetpack Compose, navegación y procesamiento de información de la aplicación.
+
+El análisis evidenció:
+
+- Comportamiento estable del consumo total de memoria durante toda la prueba.
+- Ausencia de incrementos progresivos o patrones asociados a fugas de memoria.
+- Manejo adecuado de memoria Java y memoria nativa.
+- Correcta liberación y reutilización de recursos durante la interacción del usuario.
+- Estabilidad de la aplicación bajo escenarios normales de navegación y uso.
+
+Los resultados obtenidos permiten concluir que la aplicación mantiene un consumo controlado de memoria y un comportamiento estable durante la ejecución monitoreada.
+
+## Resultados de las pruebas de la aplicacion hechas con Espresso
 
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/c6c09ae2-ed9a-4de1-a6d1-91e74f5d3a2f" />
 
