@@ -50,3 +50,18 @@ Coleccionistas: lista.
 No hay caducidad por tiempo (TTL) ni borrado automático: la caché se renueva cuando una petición exitosa vuelve a escribir en Room, o desaparece si el usuario borra datos de la app o desinstala.
 Con conectividad normal, siempre se prioriza el backend; la caché no oculta datos nuevos en el servidor.
 
+## Micro optimizaciones
+
+| Tipo | Cambio realizado | Optimización / Mejora | Beneficio |
+|---|---|---|---|
+| feat | Configuración de Lint y SonarQube | Integración de análisis estático en `build.gradle.kts` | Detección automática de problemas de calidad, rendimiento y mantenibilidad |
+| refactor | Limpieza de `MainActivity` | Eliminación de logs y código de debugging innecesario | Reduce trabajo en startup y mejora limpieza del código |
+| refactor | Limpieza de `ArtistScreen` | Remoción de callbacks vacíos y placeholders innecesarios | Código más claro, mantenible y con menos ruido visual |
+| refactor | Centralización de recursos UI | Creación de `DimensionConstants`, `TextSizeConstants` y `ColorConstants` | Evita magic numbers y mejora reutilización |
+| refactor | Centralización de colores | Adición de colores reutilizables en `colors.xml` | Mayor consistencia visual y mantenibilidad |
+| refactor | Centralización de textos | Migración de strings hardcodeadas a `strings.xml` | Facilita internacionalización y mantenimiento |
+| fix | Corrección de `UiTestTags` duplicado | Eliminación de redeclaración y restauración de referencias | Recupera estabilidad del build y mejora organización de constantes |
+
+Durante el proceso de micro-optimizaciones se implementaron mejoras enfocadas en calidad de código, mantenibilidad y buenas prácticas de desarrollo Android. Se integraron herramientas de análisis estático como Android Lint y SonarQube para identificar posibles problemas de rendimiento, duplicación y código innecesario.
+
+Adicionalmente, se realizó limpieza de código de debugging, eliminación de callbacks vacíos y centralización de recursos reutilizables como colores, textos y dimensiones. También se reorganizaron constantes de UI y etiquetas de prueba para mejorar la separación de responsabilidades y reducir deuda técnica dentro del proyecto.
