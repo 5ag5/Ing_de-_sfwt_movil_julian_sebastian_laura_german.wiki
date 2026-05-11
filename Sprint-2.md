@@ -51,7 +51,6 @@ No hay caducidad por tiempo (TTL) ni borrado automático: la caché se renueva c
 Con conectividad normal, siempre se prioriza el backend; la caché no oculta datos nuevos en el servidor.
 
 ## Micro optimizaciones
-
 | Tipo | Cambio realizado | Optimización | Beneficio |
 |---|---|---|---|
 | feat | Configuración de Lint y SonarQube | Integración de análisis estático en `build.gradle.kts` | Detección automática de problemas de calidad, rendimiento y mantenibilidad |
