@@ -1,11 +1,11 @@
 ## Reuniones del equipo
-[Link-reunion-equipo-semana-5](https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQCtuJSiWEkeTYOeZZkDiVA4AfMP9qH-IpGwEyt4MHYOgoc)
+[Link-reunion-equipo-semana-7]
 
-[Link-reunion-equipo-semana-6](https://uniandes-my.sharepoint.com/:v:/g/personal/jf_dazar1_uniandes_edu_co/IQAhp5e0VbF3RbvQzhnwlCGRAUgHp9ryQ_qefw1UTUTSYHk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PMRnYg)
+[Link-reunion-equipo-semana-8]
 
 
 ## Estrategia de pruebas
-[ESTRATEGIA.DE.PRUEBAS.V1 - IT2.pdf](https://github.com/user-attachments/files/27579891/ESTRATEGIA.DE.PRUEBAS.V1.-.IT2.pdf)
+[ESTRATEGIA.DE.PRUEBAS.V1 - IT2.pdf]
 
 ## Diseño de Arquitectura
 
