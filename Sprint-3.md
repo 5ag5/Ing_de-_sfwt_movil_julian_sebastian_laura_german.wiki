@@ -5,7 +5,13 @@
 
 
 ## Estrategia de pruebas
-[ESTRATEGIA.DE.PRUEBAS.V1 - IT2.pdf]
+[ESTRATEGIA.DE.PRUEBAS.V2 - IT3.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_pinzonm2_uniandes_edu_co/IQB_J2XfxBaHSKnkdJyfbAZWARL0m6ukLmnQZH8lFc6JvLM?e=AzKFGP)
+
+## Reflexión retrospectiva sprint 2
+
+[Reflexion Retrospectiva Sprint 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_pinzonm2_uniandes_edu_co/IQCvDso5_QbbQqiWSJRP2Y7wAfVezFVzus-vZ56A6gyM11U?e=U7ZRft)
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/l_pinzonm2_uniandes_edu_co/IQCvDso5_QbbQqiWSJRP2Y7wAfVezFVzus-vZ56A6gyM11U?e=NcP42a
 
 ## Diseño de Arquitectura
 
