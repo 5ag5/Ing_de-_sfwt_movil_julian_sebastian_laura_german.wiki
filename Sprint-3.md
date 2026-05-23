@@ -11,8 +11,6 @@
 
 [Reflexion Retrospectiva Sprint 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_pinzonm2_uniandes_edu_co/IQCvDso5_QbbQqiWSJRP2Y7wAfVezFVzus-vZ56A6gyM11U?e=U7ZRft)
 
-https://uniandes-my.sharepoint.com/:b:/g/personal/l_pinzonm2_uniandes_edu_co/IQCvDso5_QbbQqiWSJRP2Y7wAfVezFVzus-vZ56A6gyM11U?e=NcP42a
-
 ## Diseño de Arquitectura
 
 ### Explicación del diagrama de paquetes
