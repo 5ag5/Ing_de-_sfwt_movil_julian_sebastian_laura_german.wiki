@@ -47,3 +47,60 @@ Coleccionistas: lista.
 ### Notas
 No hay caducidad por tiempo (TTL) ni borrado automático: la caché se renueva cuando una petición exitosa vuelve a escribir en Room, o desaparece si el usuario borra datos de la app o desinstala.
 Con conectividad normal, siempre se prioriza el backend; la caché no oculta datos nuevos en el servidor.
+
+## Accesibilidad — Vinilos App
+
+| | |
+|---|---|
+| **Fecha** | 21 may 2026 |
+| **Herramienta** | Google Accessibility Scanner |
+| **App** | Android · Jetpack Compose |
+| **Alcance** | 8 pantallas (reportes 1–8) |
+
+## Objetivo
+
+Documentar hallazgos de accesibilidad y las correcciones aplicadas (contraste, TalkBack, campos de búsqueda).
+
+## Pantallas analizadas
+
+| Tab / flujo | Pantalla |
+|-------------|----------|
+| HOME | Bienvenida + barra inferior |
+| ALBUMS | Lista y detalle de álbum |
+| ARTISTS | Lista y detalle de artista |
+| COLLECTORS | Lista de coleccionistas |
+
+## Hallazgos
+
+| Tipo | Qué ocurría |
+|------|-------------|
+| **Contraste** | Grises claros (`#888888`, `#A0A7B5`, `#8C93A3`, dorado `#E0A126`) por debajo de 4.5:1 |
+| **Descripciones duplicadas** | Nombre repetido (imagen + título); varios ítems con “Coleccionista” |
+| **Texto no expuesto** | Bienvenida y búsqueda sin etiqueta accesible clara |
+
+<img width="400" alt="screen2" src="https://github.com/user-attachments/assets/d47a731d-1cde-47a1-a0bb-205e5d37b458" />
+<img width="400" alt="screen3" src="https://github.com/user-attachments/assets/fd9a8701-b228-413b-8a81-396f9b98664d" />
+<img width="400" alt="screen4" src="https://github.com/user-attachments/assets/e595ac81-666e-41a2-a8c0-54848e76539e" />
+
+
+<img width="400" alt="screen5" src="https://github.com/user-attachments/assets/ad966f37-eace-4d5e-af5d-e370b6808480" />
+<img width="400" alt="screen6" src="https://github.com/user-attachments/assets/e64abd03-7357-4dfa-8339-b35ff16f34c9" />
+<img width="400" alt="screen7" src="https://github.com/user-attachments/assets/2e04c5f8-3fd3-4f92-aeea-e53084a54203" />
+
+
+## Correcciones
+
+
+- **`navUnselected`** (`#5C5F66`) y **`accentGoldAccessible`** (`#7A5200`) en `ColorConstants`
+- Barra inferior: color explícito en `Text` e `Icon` de cada pestaña
+- Ítems de lista: `mergeDescendants` + descripción única; imágenes con `contentDescription = null`
+- Detalle álbum/artista: portada + título en un solo nodo semántico
+- Búsqueda: `label` + `semantics` (“Buscar coleccionistas”, etc.)
+
+**Archivos principales:** `HomeScreen`, `Components`, `Album*`, `Artist*`, `Collector*`, `UiConstants.kt`
+
+## Revalidación
+
+```bash
+./gradlew assembleDebug
+# APK: app/build/outputs/apk/debug/app-debug.apk
