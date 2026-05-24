@@ -102,12 +102,6 @@ Documentar hallazgos de accesibilidad y las correcciones aplicadas (contraste, T
 
 **Archivos principales:** `HomeScreen`, `Components`, `Album*`, `Artist*`, `Collector*`, `UiConstants.kt`
 
-## Revalidación
-
-```bash
-./gradlew assembleDebug
-# APK: app/build/outputs/apk/debug/app-debug.apk
-
 
 ## Evidencias Pruebas de Reconocimiento
 
