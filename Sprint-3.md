@@ -102,6 +102,39 @@ Documentar hallazgos de accesibilidad y las correcciones aplicadas (contraste, T
 
 **Archivos principales:** `HomeScreen`, `Components`, `Album*`, `Artist*`, `Collector*`, `UiConstants.kt`
 
+# Resumen de Resultados - Pruebas Monkey
+
+## Evidencias de la Ejecución Monkey
+
+| Evidencia | Descripción | Imagen |
+|------------|------------|---------|
+| Evidencia 1 | Inicio de la ejecución de Monkey y configuración de parámetros. | <img src="https://github.com/user-attachments/assets/904047cd-b641-4905-b7db-c77a1ae3b5cc" width="250"> |
+| Evidencia 2 | Aplicación durante la ejecución de eventos aleatorios. | <img src="https://github.com/user-attachments/assets/df449ff7-39a0-4ddf-8f59-0480b2422f6d" width="250"> |
+| Evidencia 3 | Registro de eventos generados por Monkey. | <img src="https://github.com/user-attachments/assets/9cdef955-249d-44bc-bc59-825a23bb652e" width="250"> |
+| Evidencia 4 | Intentos de navegación hacia aplicaciones externas bloqueados por Monkey. | <img src="https://github.com/user-attachments/assets/1c2e0483-9883-4d5a-be95-23d88b23a303" width="250"> |
+| Evidencia 5 | Finalización de la ejecución y resultados obtenidos. | <img src="https://github.com/user-attachments/assets/5466288d-961b-4329-8d6c-a5ec0b6a5ff9" width="250"> |
+
+| Aspecto Evaluado | Resultado | Observaciones |
+|------------------|-----------|--------------|
+| Aplicación evaluada | com.tsdc.vinilos | Aplicación bajo prueba. |
+| Herramienta utilizada | Monkey Testing | Generación automática de eventos aleatorios. |
+| Semilla utilizada | 42 | Permite reproducir exactamente la misma ejecución. |
+| Eventos configurados | 24.000 | Cantidad total de eventos planeados. |
+| Tipos de eventos | Touch (60%), Motion (20%), Navigation (10%), Major Navigation (5%), Any Event (5%) | Distribución configurada para la prueba. |
+| Eventos ejecutados (Prueba 1) | 12.774 | La ejecución se interrumpió antes de finalizar. |
+| Eventos ejecutados (Prueba 2) | Más de 6.100 observados | La ejecución continuó normalmente en el fragmento analizado. |
+| Crash de la aplicación | No detectado | No se encontraron errores tipo `FATAL EXCEPTION` o `CRASH` asociados a la aplicación. |
+| ANR de la aplicación | No detectado | No se evidenciaron bloqueos de la aplicación bajo prueba. |
+| ANR del sistema | Detectado | Se presentó un ANR en el launcher de Android (`com.google.android.apps.nexuslauncher`). |
+| Salida de la aplicación | Sí | Monkey generó eventos de navegación que intentaron abrir aplicaciones externas y componentes del sistema. |
+| Intentos de apertura de otras aplicaciones | Detectados | Se registraron intentos de acceso a Gmail, YouTube Music, Calendario y otros componentes del sistema, los cuales fueron bloqueados por la restricción del paquete evaluado. |
+| Estabilidad general | Satisfactoria | La aplicación mantuvo su ejecución frente a miles de eventos aleatorios sin evidencias de fallos propios. |
+| Resultado general | Aprobado con observaciones | No se identificaron fallos atribuibles a la aplicación; la interrupción observada correspondió a componentes del sistema Android. |
+| Evidencias (videos)| [Links](https://drive.google.com/drive/folders/1G28WLpMxR9aqRPL-O7zY62Pha5BC9nCn?usp=sharing) | Capturas de pantalla, logs Monkey y registros Logcat. |
+
+ ## Conclusiones
+Las pruebas de reconocimiento realizadas mediante Monkey Testing permitieron explorar el comportamiento de la aplicación `com.tsdc.vinilos` frente a interacciones aleatorias simuladas. Durante las ejecuciones analizadas no se identificaron cierres inesperados (*crash*) ni bloqueos (*ANR*) atribuibles a la aplicación, lo que evidencia una adecuada capacidad de respuesta ante escenarios de uso no previstos.
+
 
 ## Evidencias Pruebas de Reconocimiento
 
