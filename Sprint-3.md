@@ -139,7 +139,7 @@ Nota: Si las imagenes se ven distorsionadas o muy pequeñas abrir en una pestañ
  ## Conclusiones
 Las pruebas de reconocimiento realizadas mediante Monkey Testing permitieron explorar el comportamiento de la aplicación `com.tsdc.vinilos` frente a interacciones aleatorias simuladas. Durante las ejecuciones analizadas no se identificaron cierres inesperados (*crash*) ni bloqueos (*ANR*) atribuibles a la aplicación, lo que evidencia una adecuada capacidad de respuesta ante escenarios de uso no previstos.
 
-# Pruebas exploratorias - Rippers
+# Pruebas exploratorias - Firebase
 ## Evidencias Pruebas de Reconocimiento
 
 ### Grafico de Rastreo
