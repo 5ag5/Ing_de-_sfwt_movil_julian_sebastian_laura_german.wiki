@@ -114,6 +114,10 @@ Documentar hallazgos de accesibilidad y las correcciones aplicadas (contraste, T
 | Evidencia 4 | Intentos de navegación hacia aplicaciones externas bloqueados por Monkey. | <img src="https://github.com/user-attachments/assets/1c2e0483-9883-4d5a-be95-23d88b23a303" width="250"> |
 | Evidencia 5 | Finalización de la ejecución y resultados obtenidos. | <img src="https://github.com/user-attachments/assets/5466288d-961b-4329-8d6c-a5ec0b6a5ff9" width="250"> |
 
+Nota: Si las imagenes se ven distorsionadas o muy pequeñas abrir en una pestaña nueva
+
+## Aspectos evaluados
+
 | Aspecto Evaluado | Resultado | Observaciones |
 |------------------|-----------|--------------|
 | Aplicación evaluada | com.tsdc.vinilos | Aplicación bajo prueba. |
