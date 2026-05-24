@@ -91,6 +91,20 @@ Documentar hallazgos de accesibilidad y las correcciones aplicadas (contraste, T
 <img width="400" alt="screen6" src="https://github.com/user-attachments/assets/e64abd03-7357-4dfa-8339-b35ff16f34c9" />
 <img width="400" alt="screen7" src="https://github.com/user-attachments/assets/2e04c5f8-3fd3-4f92-aeea-e53084a54203" />
 
+## Evidencias Pruebas de Reconocimiento
+
+### Grafico de Rastreo
+https://uniandes-my.sharepoint.com/:i:/g/personal/l_pinzonm2_uniandes_edu_co/IQA-U_Xj4Xk9QLbEI3IM6jDMARKsV-QWiqmBMsZqfTxmaCU?e=As5oXR
+
+### Pantallazos de las Pantallas
+<img width="1677" height="945" alt="image" src="https://github.com/user-attachments/assets/eab037c0-dcae-4199-a24a-1e64b11f6cef" />
+
+
+### Video
+https://uniandes-my.sharepoint.com/:v:/g/personal/l_pinzonm2_uniandes_edu_co/IQDzvevS57-eTaPTYaym1KvVARgwANer6Slwux9V-2RgYnY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LWr54H
+
+### Rendimiento
+<img width="1269" height="462" alt="image" src="https://github.com/user-attachments/assets/9f72ba27-e711-4533-8186-32c94774163e" />
 
 ## Correcciones
 
